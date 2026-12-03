@@ -1,0 +1,7 @@
+numpy
+opencv-python
+sounddevice
+pillow
+imageio-ffmpeg
+mss
+pyaudiowpatch
