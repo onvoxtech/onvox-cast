@@ -6,7 +6,7 @@ import tkinter as tk
 from tkinter import ttk
 
 APP_NAME = "OnVOX Cast"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.4.0"
 COMPANY = "OnVOX Technologies"
 
 # ---- colours taken from the logo ----
@@ -117,7 +117,7 @@ def apply_theme(root):
     # tabs
     s.configure("TNotebook", background=BG, bordercolor=BORDER, tabmargins=(2, 4, 2, 0))
     s.configure("TNotebook.Tab", background=PANEL, foreground=MUTED, bordercolor=BORDER,
-                lightcolor=PANEL, padding=(12, 6), font=(FONT, 10, "bold"))
+                lightcolor=PANEL, padding=(8, 5), font=(FONT, 9, "bold"))
     s.map("TNotebook.Tab",
           background=[("selected", PANEL2), ("active", "#16245a")],
           foreground=[("selected", CYAN), ("active", FG)],

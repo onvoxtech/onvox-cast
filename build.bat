@@ -32,7 +32,7 @@ if errorlevel 1 goto fail
 echo.
 echo ==================================================
 echo   DONE!  Your installer is:
-echo   Output\OnVOX_Cast_Setup_1.0.0.exe
+echo   Output\OnVOX_Cast_Setup_1.4.0.exe
 echo ==================================================
 explorer Output
 pause

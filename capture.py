@@ -15,7 +15,7 @@ import numpy as np
 import cv2
 
 SR = 48000
-MAX_W, MAX_H = 1280, 720
+MAX_W, MAX_H = 1280, 1280
 IS_WIN = sys.platform == "win32"
 
 # ----------------------------------------------------------------------------

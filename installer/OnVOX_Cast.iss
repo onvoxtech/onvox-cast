@@ -1,8 +1,8 @@
 ; Inno Setup script for OnVOX Cast  (used by build.bat)
-; Makes:  Output\OnVOX_Cast_Setup_1.0.0.exe
+; Makes:  Output\OnVOX_Cast_Setup_1.1.0.exe
 
 #define AppName "OnVOX Cast"
-#define AppVersion "1.0.0"
+#define AppVersion "1.4.0"
 #define AppPublisher "OnVOX Technologies"
 #define AppExe "OnVOX Cast.exe"
 

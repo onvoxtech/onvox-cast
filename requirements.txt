@@ -5,3 +5,4 @@ pillow
 imageio-ffmpeg
 mss
 pyaudiowpatch
+scipy
